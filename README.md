@@ -18,7 +18,7 @@ in how teams value receivers?
 4. **Paying WR2s like WR1s rarely creates WR1s.** Only **43%** of No. 2 receivers who got WR1 money became their new team's top target, vs. 71% of established WR1s. Kirk was one of the gambles that worked.
 5. **Since 2022, contracts are shorter but more guaranteed** (guaranteed share up from ~37% to ~50%), and receivers signed at 30+ decline the most.
 6. **WR spending doesn't win games.** Across 352 team-seasons, the correlation between WR spending and win % is **0.06**. 9 of 11 Super Bowl champions were average-or-lower WR spenders. The exception: the 2015 Broncos, 2nd in WR spending with Demaryius Thomas and Emmanuel Sanders.
-7. **Epilogue, the next market reset:** if Ohio State's Jeremiah Smith (a projected top-3 2027 pick) becomes elite, his rookie deal (~$15.4M/year) would give his team **~$137M of surplus value** over four years.
+7. **Epilogue, the next market reset:** if Ohio State's Jeremiah Smith (a projected top-3 2027 pick) becomes elite, his rookie deal (projected $15.4M/year) would give his team **~$137M of surplus value** over four years.
 
 **The Sanders answer:** adjusted for cap growth, his 2016 deal is worth about **$21.3M/year in 2026**, roughly half of today's top WR salary ($42.15M). It was also about $4.4M/year below what his production called for.
 
