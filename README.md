@@ -1,5 +1,8 @@
 # The NFL Wide Receiver Market Explosion (2011–2026)
 
+> WR pay outgrew the salary cap, especially in the middle tier starting in 2022.
+> This project shows when it happened, who drove it, and whether paying receivers actually helps teams win.
+
 I was watching Emmanuel Sanders highlights from his Broncos years. He put up 1,000+ yard
 seasons from 2014 to 2016 and won Super Bowl 50, and in 2016 he signed an extension for
 3 years and $33M ($11M/year). By today's standards that felt way too low, so I wanted to find out how
