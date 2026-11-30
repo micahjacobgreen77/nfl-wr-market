@@ -38,7 +38,7 @@ def style(fig, height=430):
         font=dict(size=13),
         title_font=dict(size=16),
         legend=dict(orientation="h", yanchor="bottom", y=1.0, xanchor="left", x=0, title=None),
-        hoverlabel=dict(bgcolor="white"),
+        hoverlabel=dict(bgcolor="white", font=dict(color="#191919"), bordercolor="#d0d0d0"),
     )
     fig.update_xaxes(showgrid=False, linecolor="#d0d0d0")
     fig.update_yaxes(gridcolor="#eeeeee", zeroline=False)
