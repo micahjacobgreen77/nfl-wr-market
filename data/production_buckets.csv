@@ -1,0 +1,11 @@
+production_bucket,era,contracts,avg_cap_pct
+1) 300–599 yds,Pre-explosion (2011–21),35,2.89
+1) 300–599 yds,Post-explosion (2022–26),25,2.42
+2) 600–899 yds,Pre-explosion (2011–21),72,3.85
+2) 600–899 yds,Post-explosion (2022–26),28,4.2
+"3) 900–1,099 yds",Pre-explosion (2011–21),33,5.41
+"3) 900–1,099 yds",Post-explosion (2022–26),20,7.65
+"4) 1,100–1,299 yds",Pre-explosion (2011–21),24,7.36
+"4) 1,100–1,299 yds",Post-explosion (2022–26),20,9.97
+"5) 1,300+ yds",Pre-explosion (2011–21),30,8.36
+"5) 1,300+ yds",Post-explosion (2022–26),15,12.39
