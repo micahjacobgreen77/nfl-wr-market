@@ -1,5 +1,7 @@
 # The NFL Wide Receiver Market Explosion (2011–2026)
 
+### 🏈 [**Explore the interactive app →**](https://nfl-wr-market-study.streamlit.app)
+
 > WR pay outgrew the salary cap, especially in the middle tier starting in 2022.
 > This project shows when it happened, who drove it, and whether paying receivers actually helps teams win.
 
@@ -14,11 +16,11 @@ in how teams value receivers?
 ## Key findings
 1. **WR pay outgrew the salary cap.** From 2015 to 2026 the cap grew 2.1×. Top WR pay grew about 2.6×, and mid-tier WR pay (ranks 11–30) grew **3.3×**.
 2. **It happened in two waves.** The top of the market reset in 2019–20 (Julio Jones, DeAndre Hopkins). Then in 2022 **Christian Kirk's $18M/year deal was the first domino**, followed within weeks by eight $20M+ WR contracts.
-3. **The same production costs more since 2022:** about **1.26% more of the cap (~$3.8M/year in 2026 money)** for identical yards, touchdowns and age.
+3. **The same production costs more since 2022:** about **1.26% more of the cap (about $3.8M/year in 2026 money)** for identical yards, touchdowns and age.
 4. **Paying WR2s like WR1s rarely creates WR1s.** Only **43%** of No. 2 receivers who got WR1 money became their new team's top target, vs. 71% of established WR1s. Kirk was one of the gambles that worked.
-5. **Since 2022, contracts are shorter but more guaranteed** (guaranteed share up from ~37% to ~50%), and receivers signed at 30+ decline the most.
+5. **Since 2022, contracts are shorter but more guaranteed** (guaranteed share up from about 37% to about 50%), and receivers signed at 30+ decline the most.
 6. **WR spending doesn't win games.** Across 352 team-seasons, the correlation between WR spending and win % is **0.06**. 9 of 11 Super Bowl champions were average-or-lower WR spenders. The exception: the 2015 Broncos, 2nd in WR spending with Demaryius Thomas and Emmanuel Sanders.
-7. **Epilogue, the next market reset:** if Ohio State's Jeremiah Smith (a projected top-3 2027 pick) becomes elite, his rookie deal (projected $15.4M/year) would give his team **~$137M of surplus value** over four years.
+7. **Epilogue, the next market reset:** if Ohio State's Jeremiah Smith (a projected top-3 2027 pick) becomes elite, his rookie deal (projected $15.4M/year) would give his team **about $137M of surplus value** over four years.
 
 **The Sanders answer:** adjusted for cap growth, his 2016 deal is worth about **$21.3M/year in 2026**, roughly half of today's top WR salary ($42.15M). It was also about $4.4M/year below what his production called for.
 
@@ -46,7 +48,7 @@ in how teams value receivers?
 - **SQL:** DuckDB (joins, window functions like `RANK()`, `ROW_NUMBER()`, `FIRST_VALUE()`, `NTILE()`)
 - **Visualization:** Plotly
 - **Environment:** DataCamp DataLab
-- **App:** Streamlit *(coming soon)*
+- **App:** Streamlit, deployed on Streamlit Community Cloud
 
 ## Data
 [nflverse](https://github.com/nflverse) via `nflreadpy`: contract data from OverTheCap, plus player stats, rosters and schedules.
